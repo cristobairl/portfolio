@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="ps2-canvas" class="show-in-fun" aria-hidden="true"></canvas>
+    <header class="site-header">
+      <a href="#" class="logo" aria-label="Home">
+        <span class="logo__prompt">Jordan.</span><span class="logo__cursor" aria-hidden="true">_</span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a class="nav-link" href="#about">// 01 about</a>
+        <a class="nav-link" href="#projects">// 02 projects</a>
+        <button
+          type="button"
+          id="mode-toggle"
+          class="mode-toggle mode-toggle--nav"
+          aria-pressed="false"
+          aria-label="Switch between professional and fun mode"
+        >
+          Pro Mode / Fun Mode
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Introduction">
+        <div class="hero__inner">
+          <h1 class="hero__title">JORDAN</h1>
+          <p class="subtitle hero__subtitle">
+            <span class="show-in-pro"
+              >COMPUTER SCIENCE STUDENT. 3D PRINTING LOGISTICS.</span
+            >
+            <span class="show-in-fun">CODE. CHAOS. HARDWARE.</span>
+          </p>
+        </div>
+      </section>
+
+      <section id="about" class="about-section" aria-labelledby="about-heading">
+        <h2 id="about-heading">ABOUT</h2>
+
+        <div class="show-in-pro">
+          <p>Computer Science student at the University of South Florida graduating around 2027 or 2028. Moving from Cuba to the US at 12 meant I had to catch up to technology fast. That taught me how to adapt and iterate on my skills. Alongside my studies and a part time job, I run an Etsy 3D printing business that generated over 200 sales in six months. I use my software and 3D modeling background to scale operations and build practical solutions. My long term goal is to found and lead my own tech company.</p>
+        </div>
+
+        <div class="show-in-fun">
+          <p>Moving to the US from Cuba at 12 basically unlocked the tech tree for me. The path has not been a straight line and dealing with procrastination is half the battle. I will finish my CS degree around 2027 or 2028. Right now I am juggling classes, a part time job, and an Etsy shop where I use 3D modeling to ship physical products and hit over 200 sales in six months. I push through roadblocks because eventually I want to be the CEO calling the shots and building things that matter.</p>
+        </div>
+      </section>
+
+      <section id="education" class="education-section" aria-labelledby="education-heading">
+        <h2 id="education-heading">EDUCATION &amp; HACKATHONS</h2>
+
+        <div class="show-in-pro">
+          <p>Computer Science student at the University of South Florida. I focus on practical application through competitive hackathons including HackUSF 2025 and HackJam. Currently preparing for Hackabull 2026.</p>
+        </div>
+
+        <div class="show-in-fun">
+          <p>I study Computer Science at USF. The classes teach the theory but I learn the most by building actual projects at events like HackUSF 2025 and HackJam. Now I am getting ready for Hackabull 2026 to finally take home a win.</p>
+        </div>
+      </section>
+
+      <section id="hardware" class="ecommerce-section" aria-labelledby="hardware-heading">
+        <h2 id="hardware-heading">HARDWARE &amp; E-COMMERCE</h2>
+
+        <div class="show-in-pro">
+          <p>Founder and operator of PolyDelights. I manage an e-commerce operation that generated over 200 sales in six months. I leverage my 3D modeling and software skills to handle the entire process from digital design to physical fulfillment.</p>
+        </div>
+
+        <div class="show-in-fun">
+          <p>I run an Etsy shop called PolyDelights. I use 3D modeling to create physical products and hit over 200 sales in six months. The work is mostly just making sure the models are accurate, keeping the machines running, and shipping boxes on time.</p>
+        </div>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Projects</h2>
+        <div class="section-body">
+          <div class="projects-grid">
+            <article class="project-card">
+              <h3>POLYDELIGHTS ECOMMERCE</h3>
+              <div class="show-in-pro">
+                <p>Founder and operator of PolyDelights on Etsy. Scaled to over 200 sales in six months using my 3D modeling and software skills. I manage the entire pipeline from digital design to physical manufacturing and order fulfillment while balancing university studies and part time work.</p>
+              </div>
+              <div class="show-in-fun">
+                <p>I run an Etsy shop called PolyDelights. I use 3D modeling to make physical things people actually want to buy and hit 200 sales in six months. The day to day is dialing in the models, keeping the printers running, and shipping boxes.</p>
+              </div>
+            </article>
+
+            <article class="project-card" hidden>
+              <h3>PET REUNIFICATION</h3>
+              <div class="show-in-pro">
+                <p>Developing a system that uses image recognition to match photos of lost pets with owner contact data. Currently building the backend for photo processing and classification.</p>
+              </div>
+              <div class="show-in-fun">
+                <p>Using computer vision so anyone can snap a photo of a stray pet and find the owner. Simple tech that solves a real problem.</p>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <h3>HACKATHONS</h3>
+              <div class="show-in-pro">
+                <p>Competed in HackUSF 2025 and HackJam focusing on rapid application development under strict time constraints. Currently preparing for Hackabull 2026 with the goal of securing my first win.</p>
+              </div>
+              <div class="show-in-fun">
+                <p>Survived HackUSF 2025 and HackJam. Built some solid projects on zero sleep but have not taken home the trophy yet. Gearing up for Hackabull 2026 to finally grab that first win.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="show-in-pro">Thanks for stopping by.</p>
+      <p class="show-in-fun">You made it to the footer. That counts.</p>
+    </footer>
+
+    <div id="ps2-memory-card" class="show-in-fun">
+      <div class="ps2-spinning-block"></div>
+      <span>Reading...</span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
